@@ -1,0 +1,13 @@
+import org.gradle.api.JavaVersion
+
+// Top-level build file where you can add project-wide build logic.
+
+plugins {
+    id 'com.android.application' version '9.5.3' apply false
+}
+
+// Java version to use for Java compilation (java.CompileOptions)
+// AGP 9.x requires JDK 17+ to run; JDK 25 is supported.
+tasks.register('clean', Delete) {
+    delete rootProject.layout.buildDirectory
+}

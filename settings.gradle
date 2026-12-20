@@ -1,0 +1,16 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+    }
+}
+dependencyResolutionManagement {
+    // repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REQUIRES) // Removed due to Gradle API change
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = "GetSensors"
+include ':app'
