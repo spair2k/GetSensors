@@ -1,5 +1,11 @@
 # GetSensors Android Application
 
+[![License](https://img.shields.io/github/license/spair2k/GetSensors?style=flat-square&color=blue)](LICENSE)
+[![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com)
+[![Platform](https://img.shields.io/badge/Platform-Android-green?style=flat-square&logo=android&logoColor=white)](https://developer.android.com)
+[![minSdk](https://img.shields.io/badge/minSdk-24-brightgreen?style=flat-square&logo=android&logoColor=white)]()
+[![Built with OpenCode](https://img.shields.io/badge/Built%20with-OpenCode-090909?style=flat-square&logo=opencode&logoColor=white)](https://opencode.ai)
+
 Shows the state of all sensors on an Android smartphone in a table with dynamically updating values.
 
 ## Features
